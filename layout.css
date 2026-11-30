@@ -188,3 +188,47 @@
     }
 
 }
+
+/* =========================
+   BLOG LAYOUT
+========================= */
+
+.blog .container {
+    width: 88%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.blog .row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.featured-news {
+    display: flex;
+    align-items: center;
+}
+
+.featured-image {
+    width: 55%;
+}
+
+.featured-info {
+    width: 45%;
+}
+
+.blog-post-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.post-slider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.post-card {
+    flex-shrink: 0;
+}
