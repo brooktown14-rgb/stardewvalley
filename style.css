@@ -221,6 +221,9 @@ header {
 
 .product-card img {
     display: block;
+    width: 80%;
+    height: auto;
+    margin: 0 auto;
 }
 
 .product-card p {
@@ -250,7 +253,7 @@ header {
 .flower-divider {
     width: 100%;
     position: relative;
-    top: 85px;
+    top: 0;
 }
 
 .flower-divider img {
@@ -269,6 +272,7 @@ footer {
     color: #FFF4E2;
     padding: 35px 0 20px;
     position: relative;
+    margin-top: -85px;
     z-index: 2;
 }
 
@@ -425,33 +429,6 @@ footer img {
     text-decoration: none;
 }
 
-
-/* DIVIDER */
-
-.blog-divider {
-    width: 55%;
-    border-bottom: 2px solid #A87932;
-    margin: 30px 0 130px;
-}
-
-
-/* BROWSE BLOG POSTS */
-
-.blog-post-header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    margin-bottom: 40px;
-}
-
-.blog-post-header h2 {
-    font-family: "Stardew";
-    font-size: 32px;
-    font-weight: 400;
-    color: #1F1F1F;
-    margin: 0;
-}
-
 .sort-button {
     background: #245C4F;
     border-color: #173F35;
@@ -466,16 +443,33 @@ footer img {
 }
 
 
-/* POST SLIDER */
+/* BLOG DIVIDER */
 
-/* =========================
-   POST SLIDER
-========================= */
+.blog-divider {
+    width: 55%;
+    border-bottom: 2px solid #A87932;
+    margin: 30px 0 130px;
+}
+
+
+/* BLOG POST HEADER */
+
+.blog-post-header h2 {
+    font-family: "Stardew";
+    font-size: 32px;
+    font-weight: 400;
+    color: #1F1F1F;
+    margin: 0;
+}
+
+.blog-post-header {
+    margin-bottom: 40px;
+}
+
+
+/* BLOG POST SLIDER */
 
 .post-slider {
-    display: flex;
-    align-items: center;
-    justify-content: center;
     gap: 35px;
     overflow: hidden;
     margin: 0 -180px;
@@ -523,4 +517,729 @@ footer img {
 
 .blog .slider-dots .active {
     background: #4F4438;
+}
+
+
+/* =========================
+   MERCH PAGE
+========================= */
+
+.merch {
+    background: #FFF4E2;
+    padding: 35px 0 0;
+}
+
+
+/* MERCH TITLE */
+
+.merch-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 55px;
+}
+
+.merch-title h1 {
+    margin: 0;
+    font-family: "Stardew";
+    font-size: 48px;
+    font-weight: 400;
+    color: #E08B32;
+}
+
+.merch-title img {
+    width: 28px;
+    height: auto;
+}
+
+
+/* FEATURED MERCH */
+
+.featured-merch {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.featured-merch-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 2px solid #496B3F;
+}
+
+.featured-merch-info h2 {
+    font-family: "Stardew";
+    font-size: 32px;
+    line-height: 1.3;
+    font-weight: 400;
+    color: #1F1F1F;
+    margin: 0 0 20px;
+}
+
+.merch-description {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 55px;
+}
+
+.merch-description img {
+    width: 38px;
+    height: 38px;
+}
+
+.merch-description p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.merch-button {
+    display: inline-block;
+    background: #D99A22;
+    border: 2px solid #9A6713;
+    color: #FFF4E2;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 11px;
+    padding: 6px 14px;
+    text-decoration: none;
+    margin-left: auto;
+}
+
+
+/* MERCH DIVIDER */
+
+.merch-divider {
+    width: 55%;
+    border-bottom: 2px solid #A87932;
+    margin: 30px 0 115px;
+}
+
+
+/* SHOP MERCH */
+
+.shop-merch-header {
+    margin-bottom: 55px;
+}
+
+.shop-merch-header h2 {
+    font-family: "Stardew";
+    font-size: 32px;
+    font-weight: 400;
+    color: #1F1F1F;
+    margin: 0;
+}
+
+.filter-button,
+.merch-view-button {
+    background: #D99A22;
+    border: 2px solid #9A6713;
+    color: #FFF4E2;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 12px;
+    padding: 7px 14px;
+}
+
+.filter-button {
+    background: #245C4F;
+    border-color: #173F35;
+}
+
+.filter-button span {
+    margin-left: 5px;
+}
+
+
+/* MERCH PRODUCTS */
+
+.merch-product {
+    width: 220px;
+    border: 2px solid #496B3F;
+    text-align: center;
+}
+
+.merch-product img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.merch-product p {
+    background: #FFF4E2;
+    margin: 0;
+    padding: 8px 4px;
+    font-family: "Stardew";
+    font-size: 17px;
+    color: #496B3F;
+}
+
+
+
+
+
+/* MERCH DOTS */
+
+.merch-dots {
+    display: flex;
+    justify-content: center;
+    gap: 7px;
+    margin: 35px 0 120px;
+}
+
+.merch-dots span {
+    width: 7px;
+    height: 7px;
+    border: 1px solid #4F4438;
+    border-radius: 50%;
+    display: block;
+}
+
+.merch-dots .active {
+    background: #4F4438;
+}
+
+/* =========================
+   MEDIA PAGE
+========================= */
+
+.media {
+    background: #FFF4E2;
+    padding: 35px 0 0;
+}
+
+
+/* MEDIA TITLE */
+
+.media-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 50px;
+}
+
+.media-title h1 {
+    margin: 0;
+    font-family: "Stardew";
+    font-size: 48px;
+    font-weight: 400;
+    color: #E08B32;
+}
+
+.media-title img {
+    width: 28px;
+    height: auto;
+}
+
+
+/* =========================
+   FEATURES
+========================= */
+
+.features {
+    text-align: center;
+}
+
+.features h2 {
+    font-family: "Stardew";
+    font-size: 32px;
+    font-weight: 400;
+    color: #1F1F1F;
+    margin-bottom: 35px;
+}
+
+.feature-list {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.feature-card {
+    width: 95px;
+    text-align: left;
+}
+
+.feature-card img {
+    width: 95px;
+    height: 95px;
+    object-fit: contain;
+    display: block;
+    border: 2px solid #496B3F;
+    box-sizing: border-box;
+}
+
+.feature-card p {
+    display: inline-block;
+    font-size: 14px;
+    margin: 8px 0 0;
+    color: #1F1F1F;
+}
+
+.feature-card span {
+    float: right;
+    font-size: 16px;
+    color: #777;
+    margin-top: 5px;
+}
+
+
+/* =========================
+   SCREENSHOTS
+========================= */
+
+.screenshots {
+    margin-top: 125px;
+}
+
+.screenshots-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin-bottom: 40px;
+}
+
+.screenshots-header h2 {
+    font-family: "Stardew";
+    font-size: 32px;
+    font-weight: 400;
+    color: #1F1F1F;
+    margin: 0;
+}
+
+.screenshots-header .sort-button {
+    position: absolute;
+    left: 0;
+}
+
+.screenshots-header .view-button {
+    position: absolute;
+    right: 0;
+}
+
+
+/* SCREENSHOT SLIDER */
+
+.screenshot-slider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin: 0 -150px;
+    overflow: hidden;
+}
+
+.screenshot-card {
+    flex-shrink: 0;
+}
+
+.screenshot-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.side-screenshot {
+    width: 145px;
+}
+
+.main-screenshot {
+    width: 280px;
+}
+
+.main-screenshot img {
+    border: 2px solid #496B3F;
+}
+
+
+/* MEDIA DOTS */
+
+.media-dots {
+    display: flex;
+    justify-content: center;
+    gap: 7px;
+    margin: 55px 0 110px;
+}
+
+.media-dots span {
+    width: 7px;
+    height: 7px;
+    border: 1px solid #4F4438;
+    border-radius: 50%;
+    display: block;
+}
+
+.media-dots .active {
+    background: #4F4438;
+}
+
+/* =========================
+   MOBILE LAYOUT
+   MAX WIDTH: 478px
+========================= */
+
+@media screen and (max-width: 478px) {
+
+    /* NAVIGATION */
+
+    .nav {
+        width: 92%;
+        flex-wrap: wrap;
+        padding: 12px 0;
+        gap: 12px;
+    }
+
+    .logo {
+        width: 110px;
+        margin-left: 0;
+    }
+
+  .nav-menu {
+    order: 3;
+    width: 100%;
+    gap: 18px;
+    overflow-x: auto;
+    justify-content: center;
+}
+    .nav-menu a {
+        font-size: 16px;
+        white-space: nowrap;
+    }
+
+    .nav-icons {
+        gap: 12px;
+    }
+
+    .nav-icons img {
+        width: 20px;
+        height: 20px;
+    }
+
+
+    /* GENERAL LAYOUT */
+
+    .container {
+        width: 90%;
+    }
+
+    .row {
+        margin: 0;
+    }
+
+    .row > .col {
+        padding: 0;
+    }
+
+    h1 {
+        font-size: 42px;
+    }
+
+    h2 {
+        font-size: 32px;
+    }
+
+
+    /* HOME HERO */
+
+    .hero {
+        min-height: 420px;
+    }
+
+    .hero-image {
+        height: 420px;
+    }
+
+    .hero-content {
+        width: 100%;
+        left: 0;
+        top: 50%;
+    }
+
+    .hero-oval {
+        width: 100%;
+        height: 310px;
+        left: 0;
+    }
+
+    .hero-text {
+        padding: 25px;
+    }
+
+    .hero-content h1 {
+        font-size: 42px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+
+    /* HOME FEATURED MERCH */
+
+    .section-title {
+        gap: 10px;
+        margin: 45px 0 30px;
+    }
+
+    .section-title h2 {
+        font-size: 32px;
+    }
+
+    .section-title img {
+        width: 28px;
+    }
+
+    .col-lg-4 {
+        flex-basis: 100%;
+        max-width: 100%;
+    }
+
+    .product-card {
+        margin-bottom: 30px;
+    }
+
+    .product-card img {
+        width: 100%;
+        max-width: 220px;
+    }
+
+    .product-card p {
+        font-size: 20px;
+    }
+
+
+    /* BLOG PAGE */
+
+    .blog-title,
+    .merch-title,
+    .media-title {
+        gap: 10px;
+        margin-bottom: 35px;
+    }
+
+    .blog-title h1,
+    .merch-title h1,
+    .media-title h1 {
+        font-size: 36px;
+    }
+
+    .blog-title img,
+    .merch-title img,
+    .media-title img {
+        width: 20px;
+    }
+
+    .featured-news {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .featured-image,
+    .featured-info {
+        width: 100%;
+    }
+
+    .featured-info h2 {
+        font-size: 26px;
+    }
+
+    .blog-divider {
+        width: 100%;
+        margin: 35px 0 60px;
+    }
+
+    .blog-post-header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .blog-post-header h2 {
+        font-size: 27px;
+        order: -1;
+        text-align: center;
+    }
+
+    .post-slider {
+        justify-content: flex-start;
+        overflow-x: auto;
+        margin: 0;
+        gap: 15px;
+        padding: 0 5% 10px;
+        scroll-behavior: smooth;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .side-card {
+        width: 155px;
+    }
+
+    .main-card {
+        width: 230px;
+    }
+
+
+    /* MERCH PAGE */
+
+    .featured-merch {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .featured-merch-image,
+    .featured-merch-info {
+        width: 100%;
+    }
+
+    .featured-merch-info h2 {
+        font-size: 26px;
+    }
+
+    .merch-description {
+        margin-bottom: 25px;
+    }
+
+    .merch-divider {
+        width: 100%;
+        margin: 40px 0 60px;
+    }
+
+    .shop-merch-header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .shop-merch-header h2 {
+        font-size: 28px;
+        order: -1;
+    }
+
+    .merch-slider {
+        justify-content: flex-start;
+        overflow-x: auto;
+        gap: 18px;
+        padding-bottom: 10px;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .merch-product {
+        width: 190px;
+    }
+
+
+    /* MEDIA PAGE */
+
+    .feature-list {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .feature-card {
+        width: 95px;
+    }
+
+    .screenshots {
+        margin-top: 75px;
+    }
+
+    .screenshots-header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .screenshots-header h2 {
+        font-size: 27px;
+        order: -1;
+        text-align: center;
+    }
+
+    .screenshots-header .sort-button,
+    .screenshots-header .view-button {
+        position: static;
+    }
+
+  /* MEDIA SCREENSHOT SLIDER */
+
+.screenshot-slider {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+    width: 100%;
+    margin: 0;
+    gap: 15px;
+    padding: 10px 5% 15px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    touch-action: pan-x;
+}
+
+.screenshot-card {
+    flex-shrink: 0;
+}
+
+.side-screenshot {
+    width: 125px;
+}
+
+.main-screenshot {
+    width: 210px;
+}
+
+    .media-dots {
+        margin: 35px 0 70px;
+    }
+
+
+    /* FOOTER */
+    
+
+    .flower-divider {
+    top: -30px;
+}
+    footer {
+        padding: 30px 0 20px;
+    }
+
+    .col-lg-3,
+    .col-lg-9,
+    .col-lg-6 {
+        flex-basis: 100%;
+        max-width: 100%;
+    }
+
+    .footer-logo {
+        width: 155px;
+        margin: 0 auto 25px;
+    }
+
+    .platforms {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .platforms img {
+        width: 75px;
+        height: 30px;
+    }
+
+    .copyright {
+        font-size: 10px;
+        line-height: 1.5;
+    }
+  /* HIDE SLIDER DOTS ON MOBILE */
+
+    .slider-dots,
+    .blog-posts .slider-dots,
+    .merch-dots,
+    .media-dots {
+        display: none !important;
+    }
+
 }

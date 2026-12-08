@@ -122,87 +122,8 @@
 
 
 /* =========================
-   MOBILE
-========================= */
-
-@media screen and (max-width: 478px) {
-
-    .col-sm-1 {
-        flex-basis: 8.333%;
-        max-width: 8.333%;
-    }
-
-    .col-sm-2 {
-        flex-basis: 16.666%;
-        max-width: 16.666%;
-    }
-
-    .col-sm-3 {
-        flex-basis: 25%;
-        max-width: 25%;
-    }
-
-    .col-sm-4 {
-        flex-basis: 33.333%;
-        max-width: 33.333%;
-    }
-
-    .col-sm-5 {
-        flex-basis: 41.666%;
-        max-width: 41.666%;
-    }
-
-    .col-sm-6 {
-        flex-basis: 50%;
-        max-width: 50%;
-    }
-
-    .col-sm-7 {
-        flex-basis: 58.333%;
-        max-width: 58.333%;
-    }
-
-    .col-sm-8 {
-        flex-basis: 66.666%;
-        max-width: 66.666%;
-    }
-
-    .col-sm-9 {
-        flex-basis: 75%;
-        max-width: 75%;
-    }
-
-    .col-sm-10 {
-        flex-basis: 83.333%;
-        max-width: 83.333%;
-    }
-
-    .col-sm-11 {
-        flex-basis: 91.666%;
-        max-width: 91.666%;
-    }
-
-    .col-sm-12 {
-        flex-basis: 100%;
-        max-width: 100%;
-    }
-
-}
-
-/* =========================
    BLOG LAYOUT
 ========================= */
-
-.blog .container {
-    width: 88%;
-    max-width: 1400px;
-    margin: 0 auto;
-}
-
-.blog .row {
-    display: flex;
-    flex-wrap: wrap;
-}
 
 .featured-news {
     display: flex;
@@ -230,5 +151,41 @@
 }
 
 .post-card {
+    flex-shrink: 0;
+}
+
+
+/* =========================
+   MERCH LAYOUT
+========================= */
+
+.featured-merch {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+.featured-merch-image {
+    width: 55%;
+}
+
+.featured-merch-info {
+    width: 45%;
+}
+
+.shop-merch-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.merch-slider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.merch-product {
     flex-shrink: 0;
 }
